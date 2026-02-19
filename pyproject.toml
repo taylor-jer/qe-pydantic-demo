@@ -5,10 +5,10 @@ dependencies = [
     "outlines",
     "openai",
     "emmet",
-    # "pydantic-espresso"
+    "pydantic-espresso"
     
 ]
-#[tool.uv.sources]
-#pydantic-espresso = { git = "https://github.com/username/repository.git", rev = "main" } #"git+https://github.com/elinscott/pydantic-espresso.git"
+[tool.uv.sources]
+pydantic-espresso = { git = "https://github.com/taylor-jer/pydantic-espresso.git" }
 [tool.uv]
 package = false
